@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cum să-ți construiești o carieră în IT în 2026</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            mono: ['"Space Mono"', 'monospace'],
+            serif: ['Lora', 'Georgia', 'serif'],
+          },
+          colors: {
+            carbon: '#0d0d0d',
+            charcoal: '#161616',
+            panel: '#1e1e1e',
+            muted: '#2a2a2a',
+            zinc: '#3f3f3f',
+            acid: '#b9ff4b',
+            cyan: '#4bffef',
+            amber: '#ffb84b',
+            ghost: '#a0a0a0',
+            snow: '#f0f0f0',
+          },
+          animation: {
+            'fade-up': 'fadeUp 0.6s ease both',
+            blink: 'blink 1.1s step-end infinite',
+          },
+          keyframes: {
+            fadeUp: {
+              '0%': { opacity: '0', transform: 'translateY(20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            blink: {
+              '0%,100%': { opacity: '1' },
+              '50%': { opacity: '0' },
+            },
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background-color: #0d0d0d; color: #f0f0f0; font-family: 'Lora', Georgia, serif; }
+    ::selection { background: #b9ff4b; color: #0d0d0d; }
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #0d0d0d; }
+    ::-webkit-scrollbar-thumb { background: #3f3f3f; border-radius: 3px; }
+
+    .section-tag {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.65rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #b9ff4b;
+      background: rgba(185,255,75,0.08);
+      border: 1px solid rgba(185,255,75,0.25);
+      padding: 3px 10px;
+      display: inline-block;
+      border-radius: 2px;
+    }
+    .step-card {
+      background: #1e1e1e;
+      border: 1px solid #2a2a2a;
+      border-left: 3px solid #b9ff4b;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .step-card:hover { border-left-color: #4bffef; transform: translateX(4px); }
+    .pill {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.7rem;
+      background: rgba(75,255,239,0.1);
+      border: 1px solid rgba(75,255,239,0.3);
+      color: #4bffef;
+      padding: 3px 10px;
+      border-radius: 999px;
+      display: inline-block;
+    }
+    .pill-amber {
+      background: rgba(255,184,75,0.1);
+      border-color: rgba(255,184,75,0.3);
+      color: #ffb84b;
+    }
+    .pill-acid {
+      background: rgba(185,255,75,0.1);
+      border-color: rgba(185,255,75,0.3);
+      color: #b9ff4b;
+    }
+    .timeline-dot {
+      width: 10px; height: 10px;
+      background: #b9ff4b;
+      border-radius: 50%;
+      flex-shrink: 0;
+      margin-top: 5px;
+      box-shadow: 0 0 8px #b9ff4b;
+    }
+    .quote-block {
+      border-left: 3px solid #4bffef;
+      background: rgba(75,255,239,0.04);
+      padding: 18px 22px;
+      font-style: italic;
+      color: #d0d0d0;
+      font-family: 'Lora', serif;
+    }
+    .grid-bg {
+      background-image:
+        linear-gradient(rgba(185,255,75,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(185,255,75,0.025) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    .animate-delay-1 { animation-delay: 0.1s; }
+    .animate-delay-2 { animation-delay: 0.2s; }
+    .animate-delay-3 { animation-delay: 0.3s; }
+    .animate-delay-4 { animation-delay: 0.4s; }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- HERO -->
+  <section class="grid-bg relative overflow-hidden pt-16 pb-20 px-6">
+    <div class="absolute inset-0 bg-gradient-to-b from-carbon via-carbon/95 to-charcoal pointer-events-none"></div>
+    <div class="relative max-w-3xl mx-auto">
+      <div class="animate-fade-up">
+        <span class="section-tag">Blog · IT Career</span>
+      </div>
+
+      <h1 class="font-mono text-4xl md:text-5xl font-bold leading-tight mt-6 animate-fade-up animate-delay-1">
+        Cum să-ți construiești<br/>
+        <span class="text-acid">o carieră în IT</span><br/>
+        în 2026<span class="text-acid animate-blink">_</span>
+      </h1>
+
+      <p class="mt-5 font-serif text-ghost text-lg leading-relaxed animate-fade-up animate-delay-2">
+        Industria tech s-a schimbat radical. Automatizarea, AI-ul și piața globalizată au redefinit
+        regulile jocului — dar și oportunitățile. Ghidul de față îți arată cum să navighezi
+        smart spre o carieră solidă în IT în 2026.
+      </p>
+
+      <div class="mt-7 flex flex-wrap gap-2 animate-fade-up animate-delay-3">
+        <span class="pill">10 min citire</span>
+        <span class="pill pill-amber">Actualizat 2026</span>
+        <span class="pill pill-acid">Pentru începători & mid-level</span>
+      </div>
+
+      <div class="mt-8 flex items-center gap-3 animate-fade-up animate-delay-4">
+        <div class="w-8 h-8 rounded-full bg-muted border border-zinc flex items-center justify-center font-mono text-xs text-acid">B</div>
+        <span class="font-mono text-xs text-ghost">Bodlev · <span class="text-snow">blog personal</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <div class="h-px bg-gradient-to-r from-transparent via-zinc to-transparent"></div>
+
+  <!-- INTRO -->
+  <section class="max-w-3xl mx-auto px-6 py-12">
+    <p class="font-serif text-base leading-8 text-snow/90">
+      Fie că ești student, proaspăt absolvent sau schimbi domeniul, intrarea în IT poate părea
+      copleșitoare. Există sute de tehnologii, zeci de specializări și un val de deziinformare
+      despre „ce trebuie să știi". Acest articol taie zgomotul și îți oferă un plan concret,
+      realist, pentru 2026.
+    </p>
+
+    <div class="quote-block mt-8 rounded">
+      „Nu ai nevoie de o diplomă în informatică. Ai nevoie de consistență, un portofoliu real
+      și să știi unde să cauți oportunități."
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section class="max-w-3xl mx-auto px-6 pb-8">
+    <span class="section-tag">Pașii esențiali</span>
+    <h2 class="font-mono text-2xl font-bold mt-4 mb-8 text-snow">
+      Roadmap-ul tău în <span class="text-acid">6 etape</span>
+    </h2>
+
+    <div class="space-y-5">
+
+      <!-- Step 1 -->
+      <div class="step-card rounded p-5">
+        <div class="flex items-start gap-4">
+          <span class="font-mono text-3xl font-bold text-acid opacity-40 leading-none select-none">01</span>
+          <div>
+            <h3 class="font-mono font-bold text-snow text-base">Alege o specializare clară</h3>
+            <p class="font-serif text-ghost text-sm mt-2 leading-7">
+              Cel mai mare greșeală pe care o fac începătorii: încearcă să învețe totul simultan.
+              În 2026, piața recompensează <strong class="text-snow">T-shaped skills</strong> —
+              adâncime într-un domeniu + cunoștințe generale. Alege unul:
+            </p>
+            <div class="flex flex-wrap gap-2 mt-3">
+              <span class="pill">Web Dev</span>
+              <span class="pill pill-acid">DevOps / Cloud</span>
+              <span class="pill pill-amber">Cybersecurity</span>
+              <span class="pill">Data / AI</span>
+              <span class="pill pill-acid">Mobile</span>
+              <span class="pill pill-amber">Embedded</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="step-card rounded p-5">
+        <div class="flex items-start gap-4">
+          <span class="font-mono text-3xl font-bold text-acid opacity-40 leading-none select-none">02</span>
+          <div>
+            <h3 class="font-mono font-bold text-snow text-base">Construiește fundația tehnică</h3>
+            <p class="font-serif text-ghost text-sm mt-2 leading-7">
+              Înaintea oricărui framework, stăpânește bazele: algoritmi, structuri de date,
+              rețele, sisteme de operare. Nu sări peste asta. Platforme recomandate în 2026:
+              <span class="text-cyan">roadmap.sh</span>, <span class="text-cyan">cs50.harvard.edu</span>,
+              <span class="text-cyan">exercism.org</span>. Investiția de 3-4 luni aici îți va plăti
+              dividende pentru tot restul carierei.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="step-card rounded p-5">
+        <div class="flex items-start gap-4">
+          <span class="font-mono text-3xl font-bold text-acid opacity-40 leading-none select-none">03</span>
+          <div>
+            <h3 class="font-mono font-bold text-snow text-base">Lucrează cu AI, nu împotriva lui</h3>
+            <p class="font-serif text-ghost text-sm mt-2 leading-7">
+              În 2026, a ști să folosești <strong class="text-snow">GitHub Copilot, Claude, Cursor</strong>
+              sau alte tooluri AI nu este opțional — este o competență de bază. Trucul este să
+              înțelegi codul pe care AI-ul îl generează, nu doar să-l copiezi. Angajatorii
+              testează raționamentul, nu memorarea sintaxei.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="step-card rounded p-5">
+        <div class="flex items-start gap-4">
+          <span class="font-mono text-3xl font-bold text-acid opacity-40 leading-none select-none">04</span>
+          <div>
+            <h3 class="font-mono font-bold text-snow text-base">Construiește un portofoliu real</h3>
+            <p class="font-serif text-ghost text-sm mt-2 leading-7">
+              3 proiecte concrete valorează mai mult decât 10 certificate online. Fiecare proiect
+              ar trebui să rezolve o problemă reală, să fie pe GitHub cu README bine scris și,
+              ideal, deployat undeva accesibil. Idei rapide: un tool CLI util, un API REST,
+              un dashboard de monitoring, o aplicație web cu autentificare.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 5 -->
+      <div class="step-card rounded p-5">
+        <div class="flex items-start gap-4">
+          <span class="font-mono text-3xl font-bold text-acid opacity-40 leading-none select-none">05</span>
+          <div>
+            <h3 class="font-mono font-bold text-snow text-base">Networking strategic</h3>
+            <p class="font-serif text-ghost text-sm mt-2 leading-7">
+              Piața muncii IT în România și Moldova se mișcă mult prin referințe. Participă la
+              meetup-uri locale (Cluj-Napoca, Iași, Chișinău au comunități active), contribuie
+              la proiecte open-source, scrie pe LinkedIn despre ce înveți. Vizibilitatea contează.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 6 -->
+      <div class="step-card rounded p-5">
+        <div class="flex items-start gap-4">
+          <span class="font-mono text-3xl font-bold text-acid opacity-40 leading-none select-none">06</span>
+          <div>
+            <h3 class="font-mono font-bold text-snow text-base">Primul job: strategie, nu așteptare</h3>
+            <p class="font-serif text-ghost text-sm mt-2 leading-7">
+              Nu aplica la 200 de joburi aleatoriu. Identifică 10-15 companii care îți plac,
+              urmărește-le pe LinkedIn, personalizează fiecare aplicație. Caută internship-uri,
+              programe de trainee sau roluri junior unde există mentorat explicit. Salariul
+              inițial contează mai puțin decât <strong class="text-snow">viteza de creștere</strong>
+              și calitatea echipei.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <div class="h-px bg-gradient-to-r from-transparent via-zinc to-transparent mx-6"></div>
+
+  <!-- TIMELINE / PLAN -->
+  <section class="max-w-3xl mx-auto px-6 py-12">
+    <span class="section-tag">Plan concret</span>
+    <h2 class="font-mono text-2xl font-bold mt-4 mb-8 text-snow">
+      Primele <span class="text-cyan">12 luni</span> — ce să faci
+    </h2>
+
+    <div class="space-y-6">
+
+      <div class="flex gap-4">
+        <div class="flex flex-col items-center">
+          <div class="timeline-dot"></div>
+          <div class="w-px flex-1 bg-zinc mt-2"></div>
+        </div>
+        <div class="pb-6">
+          <span class="font-mono text-xs text-acid">Lunile 1–2</span>
+          <h4 class="font-mono font-bold text-snow text-sm mt-1">Explorare & alegerea direcției</h4>
+          <p class="font-serif text-ghost text-sm mt-1 leading-6">
+            Testează 2-3 domenii (o săptămână fiecare), citește roadmap.sh, decide specialzarea.
+            Înscrie-te la CS50 dacă vrei fundație solidă.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex gap-4">
+        <div class="flex flex-col items-center">
+          <div class="timeline-dot"></div>
+          <div class="w-px flex-1 bg-zinc mt-2"></div>
+        </div>
+        <div class="pb-6">
+          <span class="font-mono text-xs text-acid">Lunile 3–5</span>
+          <h4 class="font-mono font-bold text-snow text-sm mt-1">Construirea fundamentelor</h4>
+          <p class="font-serif text-ghost text-sm mt-1 leading-6">
+            Învață limbajul principal ales, bazele algoritmice, primul proiect personal pornit.
+            Deschide contul de GitHub și commit zilnic — chiar și mic.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex gap-4">
+        <div class="flex flex-col items-center">
+          <div class="timeline-dot"></div>
+          <div class="w-px flex-1 bg-zinc mt-2"></div>
+        </div>
+        <div class="pb-6">
+          <span class="font-mono text-xs text-acid">Lunile 6–8</span>
+          <h4 class="font-mono font-bold text-snow text-sm mt-1">Portofoliu & comunitate</h4>
+          <p class="font-serif text-ghost text-sm mt-1 leading-6">
+            Finalizează 2 proiecte concrete și deployate. Participă la primul meetup sau hackathon local.
+            Activează profilul LinkedIn și începe să postezi.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex gap-4">
+        <div class="flex flex-col items-center">
+          <div class="timeline-dot bg-cyan" style="box-shadow: 0 0 8px #4bffef;"></div>
+        </div>
+        <div>
+          <span class="font-mono text-xs text-cyan">Lunile 9–12</span>
+          <h4 class="font-mono font-bold text-snow text-sm mt-1">Job search activ</h4>
+          <p class="font-serif text-ghost text-sm mt-1 leading-6">
+            Aplică la internship-uri și roluri junior. Practică interviuri tehnice pe
+            LeetCode și Pramp. Îmbunătățește portofoliul pe baza feedback-ului primit.
+            Primul job este la 1–3 luni distanță de la aplicare activă.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <div class="h-px bg-gradient-to-r from-transparent via-zinc to-transparent mx-6"></div>
+
+  <!-- TOOLS 2026 -->
+  <section class="max-w-3xl mx-auto px-6 py-12">
+    <span class="section-tag">Tooluri</span>
+    <h2 class="font-mono text-2xl font-bold mt-4 mb-6 text-snow">
+      Stack-ul <span class="text-amber">recomandat</span> în 2026
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+      <div class="bg-panel border border-muted rounded p-4">
+        <div class="font-mono text-xs text-ghost mb-3 uppercase tracking-widest">Învățare</div>
+        <ul class="space-y-2 font-serif text-sm text-snow/80">
+          <li class="flex items-center gap-2"><span class="text-acid">▸</span> roadmap.sh — ghiduri vizuale</li>
+          <li class="flex items-center gap-2"><span class="text-acid">▸</span> cs50.harvard.edu — fundație CS</li>
+          <li class="flex items-center gap-2"><span class="text-acid">▸</span> exercism.org — exerciții practice</li>
+          <li class="flex items-center gap-2"><span class="text-acid">▸</span> The Odin Project — web dev</li>
+        </ul>
+      </div>
+
+      <div class="bg-panel border border-muted rounded p-4">
+        <div class="font-mono text-xs text-ghost mb-3 uppercase tracking-widest">Productivitate</div>
+        <ul class="space-y-2 font-serif text-sm text-snow/80">
+          <li class="flex items-center gap-2"><span class="text-cyan">▸</span> Cursor / VS Code + Copilot</li>
+          <li class="flex items-center gap-2"><span class="text-cyan">▸</span> GitHub + Git (workflow zilnic)</li>
+          <li class="flex items-center gap-2"><span class="text-cyan">▸</span> Obsidian — note tehnice</li>
+          <li class="flex items-center gap-2"><span class="text-cyan">▸</span> Docker — medii reproductibile</li>
+        </ul>
+      </div>
+
+      <div class="bg-panel border border-muted rounded p-4">
+        <div class="font-mono text-xs text-ghost mb-3 uppercase tracking-widest">Interviuri</div>
+        <ul class="space-y-2 font-serif text-sm text-snow/80">
+          <li class="flex items-center gap-2"><span class="text-amber">▸</span> LeetCode — algoritmi</li>
+          <li class="flex items-center gap-2"><span class="text-amber">▸</span> Pramp — mock interviews</li>
+          <li class="flex items-center gap-2"><span class="text-amber">▸</span> system-design-primer (GitHub)</li>
+          <li class="flex items-center gap-2"><span class="text-amber">▸</span> interviewing.io</li>
+        </ul>
+      </div>
+
+      <div class="bg-panel border border-muted rounded p-4">
+        <div class="font-mono text-xs text-ghost mb-3 uppercase tracking-widest">Vizibilitate</div>
+        <ul class="space-y-2 font-serif text-sm text-snow/80">
+          <li class="flex items-center gap-2"><span class="text-acid">▸</span> LinkedIn — networking B2B</li>
+          <li class="flex items-center gap-2"><span class="text-acid">▸</span> GitHub profile README</li>
+          <li class="flex items-center gap-2"><span class="text-acid">▸</span> Blog personal (ca acesta!)</li>
+          <li class="flex items-center gap-2"><span class="text-acid">▸</span> Contribuții open-source</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <div class="h-px bg-gradient-to-r from-transparent via-zinc to-transparent mx-6"></div>
+
+  <!-- CLOSING -->
+  <section class="max-w-3xl mx-auto px-6 py-12">
+    <div class="quote-block rounded mb-8">
+      Cea mai bună zi să începi era acum un an. A doua cea mai bună zi este astăzi.
+    </div>
+    <p class="font-serif text-ghost text-base leading-8">
+      O carieră în IT în 2026 este mai accesibilă ca oricând, dar și mai competitivă.
+      Diferența o face <span class="text-snow font-semibold">consistența</span> — nu talentul înnăscut,
+      nu diploma, nu abonamentul la 10 cursuri simultan. Alege o direcție, construiește zi de zi,
+      și pune-ți munca acolo unde lumea o poate vedea.
+    </p>
+    <p class="font-serif text-ghost text-base leading-8 mt-4">
+      Mult succes. 🚀
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-muted mt-4 py-8 px-6">
+    <div class="max-w-3xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-3">
+      <span class="font-mono text-xs text-ghost">© 2026 · Blog personal Bodlev</span>
+      <div class="flex gap-3 flex-wrap">
+        <span class="pill">IT Career</span>
+        <span class="pill pill-acid">2026</span>
+        <span class="pill pill-amber">Romania & Moldova</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
